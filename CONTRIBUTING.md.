@@ -1,0 +1,111 @@
+Contributing to Good News Campus Connect
+
+Thank you for your interest in contributing to Good News Campus Connect.
+
+Our goal is to build a reliable platform that connects university students with services, service providers and job opportunities.
+
+1. Getting Started
+
+Before contributing:
+
+1. Review the project README.
+2. Read the system architecture documentation.
+3. Understand the existing project structure.
+4. Check existing issues and pull requests before starting work.
+
+2. Development Environment
+
+The project currently uses:
+
+- HTML5
+- CSS3
+- JavaScript
+- Firebase Authentication
+- Cloud Firestore
+- Git and GitHub
+
+A modern web browser and a code editor are recommended.
+
+3. Contribution Workflow
+
+We encourage contributors to follow this process:
+
+1. Fork the repository.
+2. Create a new branch for your changes.
+3. Make focused improvements.
+4. Test your changes locally.
+5. Commit your work with a meaningful message.
+6. Push your branch to GitHub.
+7. Open a pull request describing the changes.
+8. Respond to review feedback.
+
+4. Branch Naming
+
+Use descriptive branch names, for example:
+
+- "feature/provider-verification"
+- "feature/booking-improvements"
+- "fix/login-validation"
+- "docs/update-documentation"
+
+5. Commit Message Guidelines
+
+Commit messages should explain the purpose of the change.
+
+Examples:
+
+- "feat: improve provider registration"
+- "fix: correct booking form validation"
+- "docs: update project documentation"
+- "style: improve mobile dashboard layout"
+
+6. Code Quality
+
+Contributors should:
+
+- Write clear and maintainable code.
+- Avoid unnecessary duplication.
+- Use descriptive variable and function names.
+- Preserve existing functionality where possible.
+- Test changes before submitting them.
+- Avoid committing passwords, private keys or other secrets.
+
+7. Security
+
+Security-related changes should be reviewed carefully.
+
+Firebase access must be protected with appropriate Firestore security rules and authorization checks.
+
+Never expose private user information or administrative credentials.
+
+8. Pull Request Requirements
+
+Every pull request should include:
+
+- A clear title.
+- A description of the problem or improvement.
+- A summary of the changes.
+- Testing performed.
+- Screenshots where visual changes are involved.
+
+Pull requests may require review and approval before merging.
+
+9. Reporting Issues
+
+When reporting a problem, include:
+
+- A clear description.
+- Steps to reproduce the issue.
+- Expected behaviour.
+- Actual behaviour.
+- Relevant screenshots or error messages.
+
+10. Project Ownership
+
+Contributions must respect the project's ownership and any applicable third-party rights.
+
+Submitting a contribution does not automatically grant ownership of the entire project. Any separate licensing or intellectual property arrangements should be agreed upon in writing.
+
+11. Thank You
+
+We appreciate developers who help make Good News Campus Connect more useful, secure and reliable.
